@@ -231,6 +231,36 @@
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
+
+    /* UX refinements */
+    .group { font-size: .95rem; font-weight: 600; color: var(--muted); margin: 0 0 .25rem; }
+    .roles + .group { margin-top: 2.5rem; }
+    .featured h3 a, a.title { color: var(--ink); text-decoration: none; }
+    .featured h3 a:hover, a.title:hover { color: var(--accent-ink); text-decoration: underline; text-decoration-thickness: 1px; }
+    .pubs li { transition: background-color .15s; }
+    .hero .post { max-width: 52ch; }
+    .hero .wrap { grid-template-columns: minmax(0, 1fr) 260px; align-items: center; }
+    .btn { min-height: 44px; }
+    .pubs .meta a, .featured .cite a { display: inline-block; padding-block: .15rem; }
+    @media (max-width: 880px) {
+      .hero .wrap { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 560px) {
+      header.site nav { position: relative; }
+      nav ul { gap: .85rem !important; }
+      nav a { font-size: .86rem; }
+      nav ul { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); padding-right: 1.5rem; }
+      section { padding-block: 3rem; }
+      .hero { padding-block: 2rem 3rem; }
+      .portrait { max-width: 160px; }
+      .actions .btn { flex: 1 1 auto; justify-content: center; }
+    }
+    @media print {
+      header.site, .actions, .portrait, body::before { display: none !important; }
+      .shade { background: none; }
+      a { color: inherit; }
+    }
+
     /* Dark mode */
     @media (prefers-color-scheme: dark) {
       :root {
@@ -252,7 +282,6 @@
     <a class="brand" href="#top">Chidubem Ejiofor</a>
     <nav aria-label="Sections">
       <ul>
-        <li><a href="#now">Now</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -270,7 +299,6 @@
     <div>
       <h1>Chidubem Pascal Ejiofor</h1>
       <p class="post"><strong>FRSPH</strong>. PhD researcher at the Centre for Dementia Research, Leeds Beckett University, and Lecturer at Arden University. Based in Leeds.</p>
-      <p class="lede">I study who gets timely care and who doesn&rsquo;t, from 999 calls in deprived neighbourhoods to diabetes care for people living with dementia.</p>
       <div class="actions">
         <a class="btn primary" href="https://doi.org/10.3390/ecm3040034" target="_blank" rel="noopener noreferrer">Read the latest paper</a>
         <a class="btn" href="https://orcid.org/0009-0007-8485-6963" target="_blank" rel="noopener noreferrer">ORCID record</a>
@@ -281,7 +309,7 @@
       <img src="profile.jpeg" alt="Portrait of Chidubem Pascal Ejiofor" width="846" height="1257" />
       <figcaption>
         <div class="band" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-        Five deprivation groups, from most to least deprived: the lens behind his research on access to NHS 111 and 999.
+        Five deprivation groups, from most to least deprived, as used in my research on access to NHS 111 and 999.
       </figcaption>
     </figure>
   </div>
@@ -294,7 +322,7 @@
       <article>
         <p class="when">Oct 2026 to Sep 2030</p>
         <h3>PhD on diabetes care for people living with dementia</h3>
-        <p>An <a href="https://www.alzheimers.org.uk/what-we-do/our-research/alzheimers-society-doctoral-training-centres/integrated-care/chidubem-pascal-ejiofor" target="_blank" rel="noopener noreferrer">Alzheimer&rsquo;s Society doctoral studentship</a> in the I-Care Doctoral Training Centre, working with people living with dementia, carers and primary care staff to understand what makes diabetes care hard and how to make it easier.</p>
+        <p>An <a href="https://www.alzheimers.org.uk/what-we-do/our-research/alzheimers-society-doctoral-training-centres/integrated-care/chidubem-pascal-ejiofor" target="_blank" rel="noopener noreferrer">Alzheimer&rsquo;s Society doctoral studentship</a> in the I-Care Doctoral Training Centre, exploring the challenges people living with dementia, their carers and clinicians face with diabetes management and care, and how to address them.</p>
       </article>
       <article>
         <p class="when">Published Sep 2026</p>
@@ -314,10 +342,10 @@
   <div class="wrap about">
     <div class="prose">
       <h2 id="about-h">About</h2>
-      <p>I work across research, teaching and frontline NHS services, with one question running through all of it: why does access to care differ between communities, and what can be done about it?</p>
-      <p>At the <strong>Yorkshire Ambulance Service Research Institute</strong> I led a study of how deprivation shapes the use of NHS 111 and 999, combining call data with workshops where local people in Leeds and Bradford helped interpret the findings. That work is now published and is being used to target community CPR training across Yorkshire.</p>
-      <p>My PhD at the <strong>Centre for Dementia Research, Leeds Beckett University</strong>, funded by the <strong>Alzheimer&rsquo;s Society</strong>, looks at diabetes management and care for people living with dementia. It is supervised by Professor Laura Ashley and Dr Rachael Kelley, and is built with patient, carer and community advisory groups from the start.</p>
-      <p>I teach health and care management at <strong>Arden University</strong>, support MSc public health seminars at Leeds Beckett as an Honorary Visiting Scholar, and volunteer with Yorkshire Ambulance Service.</p>
+      <p>My work spans research, university teaching and the NHS. It centres on why access to care differs between communities, and what can be done about it.</p>
+      <p>At the <strong>Yorkshire Ambulance Service Research Institute</strong> I led a study of how deprivation shapes the use of NHS 111 and 999, combining call data with workshops where local people in Leeds and Bradford helped interpret the findings. The study is now published, and I have used its findings to help plan Restart a Heart Day activity across Yorkshire.</p>
+      <p>My PhD at the <strong>Centre for Dementia Research, Leeds Beckett University</strong>, funded by the <strong>Alzheimer&rsquo;s Society</strong>, looks at diabetes management and care for people living with dementia.</p>
+      <p>I lecture at <strong>Arden University</strong>, teach MSc public health seminars at Leeds Beckett, where I am also an Honorary Visiting Scholar, and volunteer with Yorkshire Ambulance Service.</p>
     </div>
     <div>
       <div class="aside">
@@ -326,7 +354,6 @@
           <li>Health inequalities and deprivation</li>
           <li>Urgent and emergency care access</li>
           <li>Dementia and long-term conditions</li>
-          <li>Patient and public involvement</li>
           <li>Equity-centred research design</li>
         </ul>
       </div>
@@ -334,8 +361,8 @@
         <h3>Methods</h3>
         <ul>
           <li>Mixed methods and service evaluation</li>
-          <li>Qualitative interviews and focus groups</li>
-          <li>Co-production and experience-based co-design</li>
+          <li>Qualitative methods, including focus groups</li>
+          <li>Patient and public involvement workshops</li>
           <li>Systematic reviews</li>
         </ul>
       </div>
@@ -349,8 +376,8 @@
 
     <article class="featured">
       <p class="kind">Journal article, 2026</p>
-      <h3>Call Rates, Acuity and Outcomes Across Deprivation Quintiles: A Service Evaluation Using Yorkshire Ambulance Service Data with Embedded Patient and Public Involvement</h3>
-      <p>When people in deprived areas called with less urgent problems, they were less likely to be taken to hospital and more likely to call back within days. Community workshops pointed to one reason: when a GP appointment is hard to get, 111 and 999 become the way in.</p>
+      <h3><a href="https://doi.org/10.3390/ecm3040034" target="_blank" rel="noopener noreferrer">Call Rates, Acuity and Outcomes Across Deprivation Quintiles: A Service Evaluation Using Yorkshire Ambulance Service Data with Embedded Patient and Public Involvement</a></h3>
+      <p>When people in deprived areas called with less urgent problems, they were less likely to be taken to hospital and more likely to call back within days. In community workshops, some participants said that when a GP appointment is hard to get, 111 and 999 become the way in.</p>
       <p class="cite">Ejiofor, C., Blake, G., Ilesanmi, P. &amp; Wilson, C. <em>Emergency Care and Medicine</em>, 3(4), 34. <a href="https://doi.org/10.3390/ecm3040034" target="_blank" rel="noopener noreferrer">doi:10.3390/ecm3040034</a></p>
     </article>
 
@@ -372,21 +399,21 @@
       <li>
         <span class="yr">2026</span>
         <div>
-          <span class="title">Wellbeing Inequalities Among Postgraduate International Students: Social and Cultural Factors at a Northern English University</span>
+          <a class="title" href="https://doi.org/10.6084/m9.figshare.32143903" target="_blank" rel="noopener noreferrer">Wellbeing Inequalities Among Postgraduate International Students: Social and Cultural Factors at a Northern English University</a>
           <span class="meta"><span class="tag">Talk</span>Ejiofor, C. &amp; Warwick-Booth, L. GUS Academic Summit 2026, Arden University, London, 12&ndash;13 May 2026. <a href="https://doi.org/10.6084/m9.figshare.32143903" target="_blank" rel="noopener noreferrer">doi:10.6084/m9.figshare.32143903</a>. Also presented at the Oxford Graduate Inequality Review Conference 2026.</span>
         </div>
       </li>
       <li>
         <span class="yr">2025</span>
         <div>
-          <span class="title">The Developmental Harms of Solitary Confinement of Juvenile Offenders: A Systematic Review</span>
+          <a class="title" href="https://doi.org/10.13140/RG.2.2.27495.92323" target="_blank" rel="noopener noreferrer">The Developmental Harms of Solitary Confinement of Juvenile Offenders: A Systematic Review</a>
           <span class="meta"><span class="tag">Poster</span>COMIC Conference, Leeds and York Partnership NHS Foundation Trust. Best Poster Prize. <a href="https://doi.org/10.13140/RG.2.2.27495.92323" target="_blank" rel="noopener noreferrer">doi:10.13140/RG.2.2.27495.92323</a></span>
         </div>
       </li>
       <li>
         <span class="yr">2025</span>
         <div>
-          <span class="title">Banning the Use of Solitary Confinement: A Policy to Tackle the Recidivism Rate of Juveniles in the UK</span>
+          <a class="title" href="https://doi.org/10.2139/ssrn.5359663" target="_blank" rel="noopener noreferrer">Banning the Use of Solitary Confinement: A Policy to Tackle the Recidivism Rate of Juveniles in the UK</a>
           <span class="meta"><span class="tag">Preprint</span>SSRN. <a href="https://doi.org/10.2139/ssrn.5359663" target="_blank" rel="noopener noreferrer">doi:10.2139/ssrn.5359663</a></span>
         </div>
       </li>
@@ -398,7 +425,8 @@
 <section id="experience" aria-labelledby="experience-h">
   <div class="wrap">
     <h2 id="experience-h">Experience</h2>
-    <ol class="roles" reversed>
+    <h3 class="group">Current</h3>
+    <ol class="roles">
       <li>
         <p class="dates">Oct 2026 to present</p>
         <div>
@@ -406,18 +434,6 @@
           <p class="org">Centre for Dementia Research, Leeds Beckett University</p>
           <ul>
             <li>Alzheimer&rsquo;s Society-funded doctoral research on diabetes management and care for people living with dementia.</li>
-            <li>Supervised by Professor Laura Ashley and Dr Rachael Kelley.</li>
-          </ul>
-        </div>
-      </li>
-      <li>
-        <p class="dates">Jun 2026 to present</p>
-        <div>
-          <h3>Visiting Scholar (Honorary)</h3>
-          <p class="org">School of Health, Leeds Beckett University</p>
-          <ul>
-            <li>Supports public health and health promotion research.</li>
-            <li>Leads MSc Public Health seminars (2026/27) and mentors students.</li>
           </ul>
         </div>
       </li>
@@ -433,14 +449,39 @@
         </div>
       </li>
       <li>
+        <p class="dates">Jun 2026 to present</p>
+        <div>
+          <h3>Visiting Scholar (Honorary)</h3>
+          <p class="org">School of Health, Leeds Beckett University</p>
+          <ul>
+            <li>Supports public health and health promotion research in the School of Health.</li>
+            <li>Teaches MSc seminars as an associate teacher (2026/27) and mentors students.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <p class="dates">May 2025 to present</p>
+        <div>
+          <h3>Community volunteer, CPR and defibrillator training</h3>
+          <p class="org">Restart a Heart Day and Yorkshire Ambulance Service</p>
+          <ul>
+            <li>Has trained more than 250 students in CPR and defibrillator use.</li>
+            <li>Since November 2025, sits on the Yorkshire planning committee for Restart a Heart Day with Yorkshire Ambulance Service.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+    <h3 class="group">Previous</h3>
+    <ol class="roles">
+      <li>
         <p class="dates">Oct 2025 to Mar 2026</p>
         <div>
           <h3>Principal Investigator</h3>
           <p class="org">Yorkshire Ambulance Service Research Institute</p>
           <ul>
-            <li>Led a service evaluation of NHS 111 and 999 use across deprivation groups, funded through an NIHR Research Capability Funding award.</li>
+            <li>Led a service evaluation of NHS 111 and 999 use across deprivation groups.</li>
             <li>Ran community workshops in Leeds and Bradford so local people could shape and interpret the findings.</li>
-            <li>Led a team of YAS analysts and academics; the work is now published in <em>Emergency Care and Medicine</em>.</li>
+            <li>Coordinated a team of YAS analysts and academics; the study is now published in <em>Emergency Care and Medicine</em>.</li>
           </ul>
         </div>
       </li>
@@ -461,17 +502,6 @@
           <p class="org">Yorkshire Ambulance Service NHS Trust</p>
           <ul>
             <li>Delivered NHS Pathways training and competency assessments for remote care staff, and audited call handling to improve the service.</li>
-          </ul>
-        </div>
-      </li>
-      <li>
-        <p class="dates">May 2025 to present</p>
-        <div>
-          <h3>Volunteer and Restart a Heart Day planning committee</h3>
-          <p class="org">Yorkshire Ambulance Service NHS Trust</p>
-          <ul>
-            <li>Has trained more than 250 students in CPR and defibrillator use.</li>
-            <li>Since November 2025, helps plan Restart a Heart Day across Yorkshire, using research evidence to reach the communities most affected by cardiac arrest.</li>
           </ul>
         </div>
       </li>
@@ -511,7 +541,7 @@
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <h2 id="contact-h">Get in touch</h2>
-    <p>I&rsquo;m happy to hear from researchers, NHS teams, community groups and students interested in health inequalities, emergency care or dementia care. LinkedIn is the quickest way to reach me.</p>
+    <p>I&rsquo;m happy to hear from researchers, NHS teams, community groups and students interested in health inequalities, emergency care or dementia care. You can reach me on LinkedIn.</p>
     <ul class="links">
       <li><a class="btn primary" href="https://www.linkedin.com/in/chidubem-ejiofor-frsph-1a502119a" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a></li>
       <li><a class="btn" href="https://orcid.org/0009-0007-8485-6963" target="_blank" rel="noopener noreferrer">ORCID 0009-0007-8485-6963</a></li>
@@ -525,7 +555,7 @@
 <footer>
   <div class="wrap">
     <span>&copy; 2026 Chidubem Pascal Ejiofor</span>
-    <span>Leeds, UK</span>
+    <a href="#top">Back to top</a>
   </div>
 </footer>
 
