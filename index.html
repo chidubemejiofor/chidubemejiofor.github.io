@@ -261,6 +261,11 @@
       a { color: inherit; }
     }
 
+    .li-link { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 6px; flex: 0 0 auto !important; }
+    .li-link svg { width: 44px; height: 44px; display: block; transition: transform .15s; }
+    .li-link:hover svg { transform: translateY(-1px); }
+    .links { align-items: center; }
+
     /* Dark mode */
     @media (prefers-color-scheme: dark) {
       :root {
@@ -302,7 +307,7 @@
       <div class="actions">
         <a class="btn primary" href="https://doi.org/10.3390/ecm3040034" target="_blank" rel="noopener noreferrer">Read the latest paper</a>
         <a class="btn" href="https://orcid.org/0009-0007-8485-6963" target="_blank" rel="noopener noreferrer">ORCID record</a>
-        <a class="btn" href="https://www.linkedin.com/in/chidubem-ejiofor-frsph-1a502119a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="li-link" href="https://www.linkedin.com/in/chidubem-ejiofor-frsph-1a502119a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.4h2.6v8.4H7.1zM8.4 5.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.3 9.4h2.5v1.15h.04c.35-.66 1.2-1.36 2.47-1.36 2.64 0 3.13 1.74 3.13 4v4.6h-2.6v-4.08c0-.97-.02-2.22-1.36-2.22-1.36 0-1.56 1.06-1.56 2.15v4.15h-2.6z"/></svg></a>
       </div>
     </div>
     <figure class="portrait">
@@ -543,7 +548,7 @@
     <h2 id="contact-h">Get in touch</h2>
     <p>I&rsquo;m happy to hear from researchers, NHS teams, community groups and students interested in health inequalities, emergency care or dementia care. You can reach me on LinkedIn.</p>
     <ul class="links">
-      <li><a class="btn primary" href="https://www.linkedin.com/in/chidubem-ejiofor-frsph-1a502119a" target="_blank" rel="noopener noreferrer">Message me on LinkedIn</a></li>
+      <li><a class="li-link" href="https://www.linkedin.com/in/chidubem-ejiofor-frsph-1a502119a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.4h2.6v8.4H7.1zM8.4 5.2a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zM11.3 9.4h2.5v1.15h.04c.35-.66 1.2-1.36 2.47-1.36 2.64 0 3.13 1.74 3.13 4v4.6h-2.6v-4.08c0-.97-.02-2.22-1.36-2.22-1.36 0-1.56 1.06-1.56 2.15v4.15h-2.6z"/></svg></a></li>
       <li><a class="btn" href="https://orcid.org/0009-0007-8485-6963" target="_blank" rel="noopener noreferrer">ORCID 0009-0007-8485-6963</a></li>
       <li><a class="btn" href="https://www.alzheimers.org.uk/what-we-do/our-research/alzheimers-society-doctoral-training-centres/integrated-care/chidubem-pascal-ejiofor" target="_blank" rel="noopener noreferrer">PhD project page</a></li>
     </ul>
