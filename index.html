@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0e1a1d" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#0f1719" media="(prefers-color-scheme: dark)" />
   <title>Chidubem Pascal Ejiofor | Public health researcher and lecturer</title>
   <meta name="description" content="Chidubem Pascal Ejiofor, FRSPH. PhD researcher at the Centre for Dementia Research, Leeds Beckett University, and Lecturer at Arden University. Research on health inequalities, urgent and emergency care access, and dementia care." />
   <link rel="canonical" href="https://chidubemejiofor.github.io/" />
@@ -272,16 +272,25 @@
     .contact h2 { margin-bottom: 1rem; }
     .list li { padding-block: .7rem; }
 
-    /* Dark mode */
-    @media (prefers-color-scheme: dark) {
+    /* Dark mode: three clear surface levels (page, section, card), softer whites, stronger greys */
+    @media screen and (prefers-color-scheme: dark) {
       :root {
-        --paper: #0e1a1d; --shade: #13232a; --ink: #eef4f2; --text: #c5d3d1; --muted: #93a7a6;
-        --rule: #24373d; --accent: #4fb8a6; --accent-ink: #7fd1c2;
-        --q1: #0f5e57; --q2: #1d8475; --q3: #45a796; --q4: #84c7b8; --q5: #c4e5dc;
+        --paper: #0f1719; --shade: #18252a; --raised: #223238;
+        --ink: #e8efed; --text: #c8d4d2; --muted: #a3b4b3;
+        --rule: #35484e; --accent: #5bbfae; --accent-ink: #8ad8ca;
+        --q1: #17756b; --q2: #2b9384; --q3: #52b09f; --q4: #8accbd; --q5: #c9e8df;
       }
-      .btn.primary { color: #062420; }
-      .btn.primary:hover { background: #7fd1c2; color: #062420; }
-      .tag.soon { color: #f3cf86; background: #3a2c0c; }
+      .skip-link, .skip-link:focus { color: #0f1719; }
+      .btn.primary { color: #06211d; }
+      .btn.primary:hover { background: var(--accent-ink); color: #06211d; }
+      .portrait img { box-shadow: 0 0 0 1px #45595f; }
+      .now { gap: 1.25rem; }
+      .now article { background: var(--raised); padding: 1.25rem 1.35rem 1.4rem; border-radius: 0 0 6px 6px; }
+      .roles .org { color: var(--text); font-weight: 400; } /* teal is kept for links */
+      .tag { background: #1f4740; color: #a5e3d7; }
+      .tag.soon { color: #f6d797; background: #4a3910; }
+      .li-link svg { filter: brightness(.94); }
+      .li-link:hover svg { filter: none; }
     }
   </style>
 </head>
